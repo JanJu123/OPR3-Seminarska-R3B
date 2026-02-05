@@ -6,39 +6,30 @@ using System.Threading.Tasks;
 
 namespace NepremicnineLogika
 {
-    public class Nepremicnina
+    public interface IPrikazljiv
     {
+        string PridobiPodrobenOpis();
+    }
 
+    public abstract class Nepremicnina : IPrikazljiv, IComparable<Nepremicnina>
+    {
         public static int SteviloVsehNepremicnin = 0;
         public const double STOPNJA_DAVKA = 0.22;
 
-
         private readonly int _id;
         private readonly DateTime _datumVnosa;
-
-
         private string _naslov;
         private double _cena;
 
-     
         public string Naslov
         {
-            get 
-            { 
-                return _naslov; 
-            }
-            set 
-            { 
-                _naslov = value; 
-            }
+            get { return _naslov; }
+            set { _naslov = value; }
         }
 
         public double Cena
         {
-            get 
-            { 
-                return _cena; 
-            }
+            get { return _cena; }
             set
             {
                 if (value < 0) _cena = 0;
@@ -46,7 +37,6 @@ namespace NepremicnineLogika
             }
         }
 
- 
         public Nepremicnina(string naslov, double cena)
         {
             _id = ++SteviloVsehNepremicnin;
@@ -55,16 +45,16 @@ namespace NepremicnineLogika
             this.Cena = cena;
         }
 
-
         ~Nepremicnina()
         {
             Console.WriteLine($"Objekt z ID {_id} je bil uničen.");
         }
 
- 
-        public virtual double IzracunajSkupnoCeno()
+        public abstract double IzracunajSkupnoCeno();
+
+        public virtual string PridobiPodrobenOpis()
         {
-            return Cena * (1 + STOPNJA_DAVKA);
+            return $"{Naslov} ({Cena} €)";
         }
 
         public static string FormatirajCeno(double znesek)
@@ -72,14 +62,11 @@ namespace NepremicnineLogika
             return znesek.ToString("N2") + " €";
         }
 
-     
-
         public static double operator +(Nepremicnina a, Nepremicnina b)
         {
             return a.Cena + b.Cena;
         }
 
-  
         public static bool operator >(Nepremicnina a, Nepremicnina b)
         {
             return a.Cena > b.Cena;
@@ -100,7 +87,6 @@ namespace NepremicnineLogika
             }
             return result;
         }
-
     }
 }
 
