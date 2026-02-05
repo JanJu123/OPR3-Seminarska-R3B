@@ -12,14 +12,8 @@ namespace NepremicnineLogika
 
         public int Nadstropje
         {
-            get 
-            { 
-                return _nadstropje; 
-            }
-            set 
-            { 
-                _nadstropje = value; 
-            }
+            get { return _nadstropje; }
+            set { _nadstropje = value; }
         }
 
         public Stanovanje(string naslov, double cena, int nadstropje) : base(naslov, cena)
@@ -27,9 +21,19 @@ namespace NepremicnineLogika
             this.Nadstropje = nadstropje;
         }
 
+        public override double IzracunajSkupnoCeno()
+        {
+            return Cena * (1 + STOPNJA_DAVKA);
+        }
+
+        public override string PridobiPodrobenOpis()
+        {
+            return $"STANOVANJE: {Naslov}, {Nadstropje}. nadstropje, Cena z davkom: {FormatirajCeno(IzracunajSkupnoCeno())}";
+        }
+
         public override string ToString()
         {
-            return $"STANOVANJE: {Naslov} ({Cena}€, Nadstropje: {Nadstropje})";
+            return $"STANOVANJE: {Naslov} ({Cena} €)";
         }
     }
 }

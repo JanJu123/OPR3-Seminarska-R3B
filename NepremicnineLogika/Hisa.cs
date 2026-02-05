@@ -12,32 +12,28 @@ namespace NepremicnineLogika
 
         public double VelikostZemljisca
         {
-            get 
-            { 
-                return _velikostZemljisca; 
-            }
-            set 
-            { 
-                _velikostZemljisca = value; 
-            }
+            get { return _velikostZemljisca; }
+            set { _velikostZemljisca = value; }
         }
 
-
-        public Hisa(string naslov, double cena, double zemljisce): base(naslov, cena)
+        public Hisa(string naslov, double cena, double zemljisce) : base(naslov, cena)
         {
             this.VelikostZemljisca = zemljisce;
         }
 
-    
         public override double IzracunajSkupnoCeno()
         {
-            double osnovnaCena = base.IzracunajSkupnoCeno();
-            return osnovnaCena + 500;
+            return (Cena * (1 + STOPNJA_DAVKA)) + 500;
+        }
+
+        public override string PridobiPodrobenOpis()
+        {
+            return $"HIŠA: {Naslov}, Zemljišče: {VelikostZemljisca} m2, Cena z davkom in stroški: {FormatirajCeno(IzracunajSkupnoCeno())}";
         }
 
         public override string ToString()
         {
-            return $"HIŠA: {Naslov} ({Cena}€, Zemljišče: {VelikostZemljisca}m2)";
+            return $"HIŠA: {Naslov} ({Cena} €)";
         }
     }
 }
