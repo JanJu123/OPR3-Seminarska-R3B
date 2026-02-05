@@ -7,8 +7,8 @@ namespace eNepremicnine_GUI
 {
     public partial class Form1 : Form
     {
- 
-        private List<Nepremicnina> seznamNepremicnin = new List<Nepremicnina>();
+
+        private Agencija mojaAgencija = new Agencija();
 
         public Form1()
         {
@@ -41,7 +41,6 @@ namespace eNepremicnine_GUI
 
                 Nepremicnina nova;
 
-                // Logika za ustvarjanje različnih tipov
                 switch (cmbTip.SelectedItem.ToString())
                 {
                     case "Hisa":
@@ -60,10 +59,9 @@ namespace eNepremicnine_GUI
                         return;
                 }
 
-                seznamNepremicnin.Add(nova);
 
-                // Uporabi CompareTo za razvrščanje po ceni
-                seznamNepremicnin.Sort();
+                mojaAgencija.Dodaj(nova);
+                mojaAgencija.Sortiraj();
 
                 OsveziSeznam();
                 lblStevec.Text = Nepremicnina.SteviloVsehNepremicnin.ToString();
@@ -80,24 +78,17 @@ namespace eNepremicnine_GUI
 
         private void btnCenaDavek_Click_1(object sender, EventArgs e)
         {
-    
             if (dgvNepremicnine.CurrentRow != null)
             {
-  
                 int indeks = dgvNepremicnine.CurrentRow.Index;
 
-      
-                if (indeks >= 0 && indeks < seznamNepremicnin.Count)
+                if (indeks >= 0 && indeks < mojaAgencija.Stevilo)
                 {
-                    Nepremicnina izbrana = seznamNepremicnin[indeks];
-
    
-                    double koncna = izbrana.IzracunajSkupnoCeno();
+                    Nepremicnina izbrana = mojaAgencija[indeks];
 
-        
-                    string formatirano = Nepremicnina.FormatirajCeno(koncna);
-
-                    MessageBox.Show($"Nepremičnina: {izbrana.Naslov}\nKončna cena: {formatirano}", "Izračun");
+ 
+                    MessageBox.Show(izbrana.PridobiPodrobenOpis(), "Podroben izpis");
                 }
             }
             else
@@ -109,21 +100,19 @@ namespace eNepremicnine_GUI
 
         private void btnPrimerjaj_Click_1(object sender, EventArgs e)
         {
-            // Preveri, če sta v DataGridView izbrani točno dve vrstici
             if (dgvNepremicnine.SelectedRows.Count == 2)
             {
                 int idx1 = dgvNepremicnine.SelectedRows[0].Index;
                 int idx2 = dgvNepremicnine.SelectedRows[1].Index;
 
-                Nepremicnina n1 = seznamNepremicnin[idx1];
-                Nepremicnina n2 = seznamNepremicnin[idx2];
+  
+                Nepremicnina n1 = mojaAgencija[idx1];
+                Nepremicnina n2 = mojaAgencija[idx2];
 
-                // Uporaba preobloženih operatorjev > in <
                 string msg = (n1 > n2) ? $"{n1.Naslov} je DRAŽJA od {n2.Naslov}."
                                        : (n1 < n2) ? $"{n2.Naslov} je DRAŽJA od {n1.Naslov}."
                                                    : "Ceni sta enaki.";
 
-                // Uporaba operatorja + za seštevek cene
                 double skupaj = n1 + n2;
 
                 MessageBox.Show(msg + "\nSkupaj: " + Nepremicnina.FormatirajCeno(skupaj), "Primerjava");
@@ -139,12 +128,13 @@ namespace eNepremicnine_GUI
         {
             dgvNepremicnine.Rows.Clear();
 
-            foreach (var n in seznamNepremicnin)
+
+            for (int i = 0; i < mojaAgencija.Stevilo; i++)
             {
-                string tip = n.GetType().Name; // Avtomatsko dobi ime razreda
+                Nepremicnina n = mojaAgencija[i];
+                string tip = n.GetType().Name;
                 string specificno = "";
 
-                // Preverjanje tipov in izpis unikatnih lastnosti
                 if (n is Hisa h)
                     specificno = h.VelikostZemljisca + " m2";
                 else if (n is Stanovanje s)
@@ -154,7 +144,6 @@ namespace eNepremicnine_GUI
                 else if (n is Skladisce sk)
                     specificno = "Višina: " + sk.VisinaStropa + " m";
 
-                // Dodajanje vrstice v tabelo
                 dgvNepremicnine.Rows.Add(n.Naslov, tip, specificno, Nepremicnina.FormatirajCeno(n.Cena));
             }
         }

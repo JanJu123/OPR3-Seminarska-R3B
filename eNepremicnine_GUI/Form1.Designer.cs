@@ -63,7 +63,7 @@
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(151, 46);
+            label2.Location = new Point(297, 46);
             label2.Name = "label2";
             label2.Size = new Size(34, 15);
             label2.TabIndex = 1;
@@ -72,7 +72,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(271, 46);
+            label3.Location = new Point(153, 46);
             label3.Name = "label3";
             label3.Size = new Size(23, 15);
             label3.TabIndex = 2;
@@ -97,7 +97,8 @@
             // 
             // numCena
             // 
-            numCena.Location = new Point(151, 68);
+            numCena.Location = new Point(297, 68);
+            numCena.Maximum = new decimal(new int[] { 100000000, 0, 0, 0 });
             numCena.Name = "numCena";
             numCena.Size = new Size(80, 23);
             numCena.TabIndex = 5;
@@ -106,8 +107,8 @@
             // cmbTip
             // 
             cmbTip.FormattingEnabled = true;
-            cmbTip.Items.AddRange(new object[] { "Hisa", "Stanovanje" });
-            cmbTip.Location = new Point(271, 68);
+            cmbTip.Items.AddRange(new object[] { "Hisa", "Stanovanje", "Garaža", "Skladišče" });
+            cmbTip.Location = new Point(153, 68);
             cmbTip.Name = "cmbTip";
             cmbTip.Size = new Size(104, 23);
             cmbTip.TabIndex = 6;
