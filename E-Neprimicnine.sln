@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NepremicnineLogika", "NepremicnineLogika\NepremicnineLogika.csproj", "{37434BD0-8122-4126-8942-7E2C2FA57609}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "eNepremicnine_GUI", "eNepremicnine_GUI\eNepremicnine_GUI.csproj", "{B95BD20B-0DE4-4574-B9E6-D243709E9A14}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{37434BD0-8122-4126-8942-7E2C2FA57609}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37434BD0-8122-4126-8942-7E2C2FA57609}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37434BD0-8122-4126-8942-7E2C2FA57609}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37434BD0-8122-4126-8942-7E2C2FA57609}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B95BD20B-0DE4-4574-B9E6-D243709E9A14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B95BD20B-0DE4-4574-B9E6-D243709E9A14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B95BD20B-0DE4-4574-B9E6-D243709E9A14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B95BD20B-0DE4-4574-B9E6-D243709E9A14}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {73A0FF82-0DB0-4E0F-9C8D-59BD4089267B}
+	EndGlobalSection
+EndGlobal
