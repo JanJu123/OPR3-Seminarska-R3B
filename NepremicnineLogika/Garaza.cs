@@ -8,17 +8,29 @@ namespace NepremicnineLogika
 {
     public class Garaza : Nepremicnina
     {
-        public bool ImaElektriko { get; set; }
+        private bool _imaElektriko;
 
-        public Garaza(string naslov, double cena, bool imaElektriko) : base(naslov, cena)
+        public bool ImaElektriko
         {
-            this.ImaElektriko = imaElektriko;
+            get { return _imaElektriko; }
+            set { _imaElektriko = value; }
         }
 
-        public override string ToString()
+        public Garaza(string naslov, double cena, bool elektrika) : base(naslov, cena)
         {
-            string elektrika = ImaElektriko ? "z elektriko" : "brez elektrike";
-            return $"GARAŽA: {Naslov} ({Cena}€, {elektrika})";
+            this.ImaElektriko = elektrika;
+        }
+
+        public override double IzracunajSkupnoCeno()
+        {
+            // Garaža ima samo osnovni davek
+            return Cena * (1 + STOPNJA_DAVKA);
+        }
+
+        public override string PridobiPodrobenOpis()
+        {
+            string status = ImaElektriko ? "z elektriko" : "brez elektrike";
+            return $"GARAŽA: {Naslov}, {status}, Cena: {FormatirajCeno(IzracunajSkupnoCeno())}";
         }
     }
 }

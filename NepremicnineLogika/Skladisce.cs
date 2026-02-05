@@ -6,18 +6,7 @@ using System.Threading.Tasks;
 
 namespace NepremicnineLogika
 {
-    public class Skladisce : Nepremicnina
+    public class Skladisce
     {
-        public double VisinaStropa { get; set; }
-
-        public Skladisce(string naslov, double cena, double visina) : base(naslov, cena)
-        {
-            this.VisinaStropa = visina;
-        }
-
-        public override string ToString()
-        {
-            return $"SKLADIŠČE: {Naslov} ({Cena}€, Višina: {VisinaStropa}m)";
-        }
     }
 }
