@@ -23,7 +23,6 @@ namespace NepremicnineLogika
 
         public override double IzracunajSkupnoCeno()
         {
-            // Garaža ima samo osnovni davek
             return Cena * (1 + STOPNJA_DAVKA);
         }
 

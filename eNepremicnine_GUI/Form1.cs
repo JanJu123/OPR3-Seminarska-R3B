@@ -13,11 +13,18 @@ namespace eNepremicnine_GUI
         public Form1()
         {
             InitializeComponent();
+            mojaAgencija.ObSpremembiZbirke += PrikaziObvestiloDogodka;
+        }
+
+        private void PrikaziObvestiloDogodka(string sporociloIzLogike)
+        {
+
+            MessageBox.Show(sporociloIzLogike, "Obvestilo o spremembi", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
         private void Form1_Load(object sender, EventArgs e)
         {
-       
+
             if (cmbTip.Items.Count > 0)
                 cmbTip.SelectedIndex = 0;
 
@@ -84,10 +91,10 @@ namespace eNepremicnine_GUI
 
                 if (indeks >= 0 && indeks < mojaAgencija.Stevilo)
                 {
-   
+
                     Nepremicnina izbrana = mojaAgencija[indeks];
 
- 
+
                     MessageBox.Show(izbrana.PridobiPodrobenOpis(), "Podroben izpis");
                 }
             }
@@ -105,7 +112,7 @@ namespace eNepremicnine_GUI
                 int idx1 = dgvNepremicnine.SelectedRows[0].Index;
                 int idx2 = dgvNepremicnine.SelectedRows[1].Index;
 
-  
+
                 Nepremicnina n1 = mojaAgencija[idx1];
                 Nepremicnina n2 = mojaAgencija[idx2];
 
@@ -149,8 +156,8 @@ namespace eNepremicnine_GUI
         }
 
 
-        private void label6_Click(object sender, EventArgs e) 
-        { 
+        private void label6_Click(object sender, EventArgs e)
+        {
 
         }
         private void txtNaslov_TextChanged(object sender, EventArgs e)
@@ -158,7 +165,7 @@ namespace eNepremicnine_GUI
 
         }
         private void numCena_ValueChanged(object sender, EventArgs e)
-        { 
+        {
 
         }
         private void cmbTip_SelectedIndexChanged(object sender, EventArgs e)
@@ -170,6 +177,11 @@ namespace eNepremicnine_GUI
 
         }
         private void lstNepremicnine_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label4_Click(object sender, EventArgs e)
         {
 
         }

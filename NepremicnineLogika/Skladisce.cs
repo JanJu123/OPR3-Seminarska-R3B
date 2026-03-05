@@ -23,7 +23,7 @@ namespace NepremicnineLogika
 
         public override double IzracunajSkupnoCeno()
         {
-            // Skladišče ima zaradi velikosti nižji davek ali specifičen strošek
+
             return Cena * (1 + (STOPNJA_DAVKA / 2));
         }
 

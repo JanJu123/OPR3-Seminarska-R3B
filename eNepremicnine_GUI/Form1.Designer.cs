@@ -83,9 +83,10 @@
             label4.AutoSize = true;
             label4.Location = new Point(418, 46);
             label4.Name = "label4";
-            label4.Size = new Size(126, 15);
+            label4.Size = new Size(62, 15);
             label4.TabIndex = 3;
-            label4.Text = "Zemljišče / Nadstropje";
+            label4.Text = "Posebnost";
+            label4.Click += label4_Click;
             // 
             // txtNaslov
             // 

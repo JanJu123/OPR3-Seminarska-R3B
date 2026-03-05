@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("eNepremicnine_GUI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d3b705b1ccea47182ba1b13a79a91be3b04a6ccb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ee3ac41df6f872ff57d77f67e2890f440a2e9798")]
 [assembly: System.Reflection.AssemblyProductAttribute("eNepremicnine_GUI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("eNepremicnine_GUI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
