@@ -38,3 +38,5 @@ D:\R3B\OPR\Izdelek\E-Neprimicnine\eNepremicnine_GUI\obj\Debug\net8.0-windows\ref
 D:\R3B\OPR\Izdelek\E-Neprimicnine\eNepremicnine_GUI\obj\Debug\net8.0-windows\eNepremicnine_GUI.pdb
 D:\R3B\OPR\Izdelek\E-Neprimicnine\eNepremicnine_GUI\obj\Debug\net8.0-windows\eNepremicnine_GUI.genruntimeconfig.cache
 D:\R3B\OPR\Izdelek\E-Neprimicnine\eNepremicnine_GUI\obj\Debug\net8.0-windows\ref\eNepremicnine_GUI.dll
+K:\R3B\OPR\Izdelek\E-Neprimicnine\eNepremicnine_GUI\bin\Debug\net8.0-windows\NepremicnineLogika.xml
+K:\R3B\OPR\Izdelek\E-Neprimicnine\eNepremicnine_GUI\obj\Debug\net8.0-windows\eNepremicnine_GUI.sourcelink.json

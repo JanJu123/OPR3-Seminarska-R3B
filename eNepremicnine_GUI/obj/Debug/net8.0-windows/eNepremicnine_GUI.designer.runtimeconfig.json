@@ -12,8 +12,8 @@
       }
     ],
     "additionalProbingPaths": [
-      "C:\\Users\\janju\\.dotnet\\store\\|arch|\\|tfm|",
-      "C:\\Users\\janju\\.nuget\\packages",
+      "C:\\Users\\jan.jurhar.20626\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\jan.jurhar.20626\\.nuget\\packages",
       "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
     ],
     "configProperties": {

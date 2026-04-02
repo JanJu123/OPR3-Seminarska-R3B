@@ -89,7 +89,3 @@ namespace NepremicnineLogika
         }
     }
 }
-
-// Dodaj več tipov (skladišče, garaža...)
-// Popravi DataGrid, da se podatki pravlno prikažejo
-// Dodaj še kak konstruktor, override CompareTo, za primerjanje stanovanj, dinamičn izračunavanje vrednosti...

@@ -20,3 +20,6 @@ D:\R3B\OPR\Izdelek\E-Neprimicnine\NepremicnineLogika\obj\Debug\net8.0\Nepremicni
 D:\R3B\OPR\Izdelek\E-Neprimicnine\NepremicnineLogika\obj\Debug\net8.0\refint\NepremicnineLogika.dll
 D:\R3B\OPR\Izdelek\E-Neprimicnine\NepremicnineLogika\obj\Debug\net8.0\NepremicnineLogika.pdb
 D:\R3B\OPR\Izdelek\E-Neprimicnine\NepremicnineLogika\obj\Debug\net8.0\ref\NepremicnineLogika.dll
+K:\R3B\OPR\Izdelek\E-Neprimicnine\NepremicnineLogika\obj\Debug\net8.0\NepremicnineLogika.sourcelink.json
+K:\R3B\OPR\Izdelek\E-Neprimicnine\NepremicnineLogika\bin\Debug\net8.0\NepremicnineLogika.xml
+K:\R3B\OPR\Izdelek\E-Neprimicnine\NepremicnineLogika\obj\Debug\net8.0\NepremicnineLogika.xml

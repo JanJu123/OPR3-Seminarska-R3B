@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NepremicnineLogika</name>
+    </assembly>
+    <members>
+        <member name="T:NepremicnineLogika.AgencijaDogodekHandler">
+            <summary>
+            Delegat, ki določa podpis za dogodke v razredu Agencija.
+            </summary>
+            <param name="sporocilo">Besedilo obvestila, ki se pošlje ob sprožitvi dogodka.</param>
+        </member>
+        <member name="T:NepremicnineLogika.Agencija">
+            <summary>
+            Razred Agencija upravlja z zbirko nepremičnin in omogoča obveščanje preko dogodkov.
+            </summary>
+        </member>
+        <member name="E:NepremicnineLogika.Agencija.ObSpremembiZbirke">
+            <summary>
+            Dogodek, ki se sproži ob vsaki spremembi (dodajanju) v zbirki nepremičnin.
+            </summary>
+        </member>
+        <member name="M:NepremicnineLogika.Agencija.Dodaj(NepremicnineLogika.Nepremicnina)">
+            <summary>
+            Doda novo nepremičnino v seznam in sproži dogodek za GUI.
+            </summary>
+            <param name="n">Objekt nepremičnine, ki ga dodajamo.</param>
+        </member>
+        <member name="P:NepremicnineLogika.Agencija.Stevilo">
+            <summary>
+            Vrne skupno število nepremičnin v agenciji.
+            </summary>
+        </member>
+        <member name="M:NepremicnineLogika.Agencija.Sortiraj">
+            <summary>
+            Razvrsti nepremičnine v seznamu po ceni (uporablja IComparable).
+            </summary>
+        </member>
+        <member name="P:NepremicnineLogika.Agencija.Item(System.Int32)">
+            <summary>
+            Indekser za dostop do nepremičnin preko zaporedne številke.
+            </summary>
+            <param name="indeks">Indeks nepremičnine v seznamu.</param>
+            <returns>Objekt Nepremicnina na podanem mestu.</returns>
+        </member>
+    </members>
+</doc>

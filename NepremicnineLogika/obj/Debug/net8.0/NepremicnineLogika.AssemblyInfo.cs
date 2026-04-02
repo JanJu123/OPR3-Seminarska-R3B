@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NepremicnineLogika")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ee3ac41df6f872ff57d77f67e2890f440a2e9798")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+385da3b150fc4a9de81ee6a5e89418a55bf9cfb7")]
 [assembly: System.Reflection.AssemblyProductAttribute("NepremicnineLogika")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NepremicnineLogika")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
